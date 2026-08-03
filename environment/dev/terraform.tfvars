@@ -4,6 +4,12 @@ rgs = {
     name     = "my-dev-rg"
     location = "central india"
   }
+
+  rg2 = {
+    name     = "unused_rg"
+    location = "central india"
+  }
+
 }
 
 vnets = {
