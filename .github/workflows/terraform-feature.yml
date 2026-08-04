@@ -53,7 +53,7 @@ jobs:
         run: tfsec . --format json --out tfsec-report.json
 
       - name: Upload tfsec report
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
          name: tfsec-report
          path: tfsec-report.json
@@ -64,7 +64,7 @@ jobs:
           tflint --format json > tflint-report.json
 
       - name: Upload tflint report
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
          name: tflint-report
          path: tflint-report.json
