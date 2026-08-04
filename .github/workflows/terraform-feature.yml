@@ -89,7 +89,8 @@ jobs:
          path: tflint-report.json
         
       - name: gitleaks (secrets detection)
-        run: gitleaks detect --no-git --source . --config gitleaks.toml --report-format json --report-path report.json
+      # run: gitleaks detect --no-git --source . --config gitleaks.toml --report-format json --report-path report.json
+        run: gitleaks detect --no-git --source . --report-format json --report-path report.json
         
       - name: Terraform plan
         run: terraform plan -out=tfplan
