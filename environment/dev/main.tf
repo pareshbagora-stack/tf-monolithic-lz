@@ -39,5 +39,5 @@ module "bastion-module" {
       bastion_subnet_id   = module.snet-module.snets["bastion_subnet"].id
     }
   }
-  
+
 }
