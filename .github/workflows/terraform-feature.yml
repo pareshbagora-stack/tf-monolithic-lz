@@ -48,7 +48,10 @@ jobs:
         run: terraform fmt -check environment/dev
 
       - name: Terraform validate
-        run: terraform validate environment/dev
+        run: |
+         cd environment/dev
+         terraform validate -no-color
+
 
 
       - name: Install tfsec
