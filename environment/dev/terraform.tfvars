@@ -4,12 +4,6 @@ rgs = {
     name     = "my-dev-rg"
     location = "central india"
   }
-
-  rg2 = {
-    name     = "unused_rg"
-    location = "central india"
-  }
-
 }
 
 vnets = {
@@ -40,7 +34,7 @@ snets = {
     name                 = "AzureBastionSubnet" # MUST be exactly "AzureBastionSubnet"
     resource_group_name  = "my-dev-rg"
     virtual_network_name = "my-dev-vnet"
-    address_prefixes     = ["10.0.3.0/26"]      # Requires /26 or larger
+    address_prefixes     = ["10.0.3.0/26"] # Requires /26 or larger
   }
 }
 
@@ -92,7 +86,7 @@ vms = {
 #     location = "central india"
 #     resource_group_name = "my-dev-rg"
 #     bastion_name = "my-dev-bastion"
-    
+
 
 #   }
 # }

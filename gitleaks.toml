@@ -1,0 +1,7 @@
+title = "Custom Gitleaks Rules"
+
+[[rules]]
+id = "terraform-admin-password"
+description = "Detect hardcoded admin_password in Terraform"
+regex = '''(?i)admin_password\s*=?\s*".{1,}"'''
+tags = ["terraform", "password", "security"]

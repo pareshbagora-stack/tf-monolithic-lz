@@ -1,0 +1,50 @@
+[
+ {
+  "RuleID": "terraform-admin-password",
+  "Description": "Detect hardcoded admin_password in Terraform",
+  "StartLine": 67,
+  "EndLine": 67,
+  "StartColumn": 6,
+  "EndColumn": 39,
+  "Match": "admin_password       = \"user1@pwd\"",
+  "Secret": "admin_password       = \"user1@pwd\"",
+  "File": "environment/dev/terraform.tfvars",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 3.8077636,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [
+   "terraform",
+   "password",
+   "security"
+  ],
+  "Fingerprint": "environment/dev/terraform.tfvars:terraform-admin-password:67"
+ },
+ {
+  "RuleID": "terraform-admin-password",
+  "Description": "Detect hardcoded admin_password in Terraform",
+  "StartLine": 79,
+  "EndLine": 79,
+  "StartColumn": 6,
+  "EndColumn": 39,
+  "Match": "admin_password       = \"user2@pwd\"",
+  "Secret": "admin_password       = \"user2@pwd\"",
+  "File": "environment/dev/terraform.tfvars",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 3.8077636,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [
+   "terraform",
+   "password",
+   "security"
+  ],
+  "Fingerprint": "environment/dev/terraform.tfvars:terraform-admin-password:79"
+ }
+]
