@@ -40,8 +40,10 @@ jobs:
         run: echo Hello, world!
 
       - name: Terraform init
-        run: terraform init -backend=false -input=false -no-color -chdir=environment/dev
-  
+        run: |
+         cd environment/dev
+         terraform init -backend=false -input=false -no-color
+     
       - name: Terraform fmt
         run: terraform fmt -check environment/dev
 
