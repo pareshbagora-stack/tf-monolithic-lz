@@ -38,7 +38,10 @@ jobs:
       # Runs a single command using the runners shell
       - name: Run a one-line script
         run: echo Hello, world!
-           
+
+      - name: Terraform init
+        run: terraform init -backend=false -input=false -no-color -chdir=environment/dev
+  
       - name: Terraform fmt
         run: terraform fmt -check environment/dev
 
