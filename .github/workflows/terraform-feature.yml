@@ -43,6 +43,7 @@ jobs:
         run: |
          cd environment/dev
          terraform init -backend=false -input=false -no-color
+         terraform init -reconfigure -input=false -no-color
 
       - name: Terraform fmt
         run: terraform fmt -check environment/dev
