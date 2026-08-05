@@ -8,7 +8,7 @@ terraform {
 
   backend "azurerm" {
     resource_group_name  = "Optimus"
-    storage_account_name = "optimustfstate"
+    storage_account_name = "optimustfstate1"
     container_name       = "tfstate"
     key                  = "dev.terraform.tfstate"
   }
